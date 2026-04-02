@@ -182,7 +182,7 @@ function Hero() {
               }}
             >
               <img
-                src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?w=600&q=80"
+                src="../assets/p1.png"
                 alt="Citizens using digital services"
                 style={{
                   width: "100%",

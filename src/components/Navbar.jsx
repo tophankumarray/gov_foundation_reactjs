@@ -17,7 +17,7 @@ function Navbar() {
       style={{
         background: "#fff",
         boxShadow: "0 2px 12px rgba(0,0,0,.06)",
-        padding: "14px 0",
+        padding: "8px 0",
         position: "sticky",
         top: 0,
         zIndex: 1000,
@@ -39,24 +39,16 @@ function Navbar() {
           style={{
             textDecoration: "none",
             display: "flex",
-            flexDirection: "column",
+            flexDirection: "row",
+            alignItems: "center",
             lineHeight: 1,
           }}
         >
-          <span style={{ fontSize: 28, fontWeight: 800, letterSpacing: -1 }}>
-            <span style={{ color: C.orange }}>e</span>
-            <span style={{ color: C.blue }}>GOV</span>
-          </span>
-          <span
-            style={{
-              fontSize: 10,
-              letterSpacing: 3,
-              color: C.muted,
-              marginTop: -4,
-            }}
-          >
-            FOUNDATION
-          </span>
+          <img
+            src="./assets/logo.png"
+            alt="Citizens using digital services"
+            style={{ width: "auto", height: "32px", borderRadius: "20px" }}
+          />
         </a>
 
         {/* Desktop nav */}
